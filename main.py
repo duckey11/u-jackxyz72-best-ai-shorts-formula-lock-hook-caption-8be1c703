@@ -18,7 +18,6 @@ ENTRY = (
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY)
     os.chmod("/output/entry.txt", 0o644)
